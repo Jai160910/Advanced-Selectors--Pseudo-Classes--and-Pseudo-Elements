@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced selectors</title>
+</head>
+<style>
+ input [type="text"]{
+ border: 5px green solid;
+}
+ul>li{
+    color: blue;
+}
+h2+h3{
+    background-color: rebeccapurple;
+}
+</style>
+<body>
+    <!---attribute selector--->
+    <input type="text" placeholder="Enter the name">
+    <!---child selector--->
+    <ul>
+        <li>Students</li>
+        <li>Coders</li>
+    </ul>
+    <!---sibling selector--->
+    <h2>Books</h2>
+    <h3>Stationary</h3>
+</body>
+</html>
